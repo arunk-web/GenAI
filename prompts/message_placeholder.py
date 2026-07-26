@@ -17,6 +17,9 @@ with open('prompts/chat_history.txt') as f:
 print(chat_history)
 
 # create prompt
-prompy = chat_template.invoke({'chat_history':chat_history , 'query':'where is my refund'})
+prompt = chat_template.invoke({'chat_history':chat_history , 'query':'where is my refund'})
 
-print(prompy)
+print(prompt)
+
+
+# message placeholder used to retrive and store the chat historyy
