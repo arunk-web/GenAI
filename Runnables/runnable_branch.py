@@ -33,6 +33,6 @@ branch_chain = RunnableBranch(
 final_chain = RunnableSequence(report_gen_chain,branch_chain);
 
 
-result = final_chain.invoke({'topic':'Russia vs Ukraine'});
+result = final_chain.invoke({'topic ':'Russia vs Ukraine'});
 
-print(result);
+print(result );
